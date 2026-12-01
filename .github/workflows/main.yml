@@ -24,4 +24,4 @@ jobs:
             git pull origin main
             npm install
             npm run build
-            pm2 restart "Bicycle Frontend" || pm2 start --name "Bicycle Frontend" http-server -- /home/tizal/6weeks_tizal_MEAN/dist -p 4200
+            pm2 restart "Bicycle Frontend" || pm2 start --name " Frontend" http-server -- -p 4200 -d false
