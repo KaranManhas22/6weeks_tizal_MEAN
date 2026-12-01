@@ -9,11 +9,11 @@ if (environment.production) {
 }
 
 export function baseurl(){
-  return "http://51.8.83.62:3015/api/";
+  return "https://tizalb.deployhub.in/api/";
 }
 
 export function imageurl(){
-  return "http://51.8.83.62:3015/";
+  return "https://tizalb.deployhub.in/";
 }
 
 const provider = [
